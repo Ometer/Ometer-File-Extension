@@ -1,0 +1,25 @@
+{
+  "name": "ometer",
+  "displayName": "ometer-language",
+  "description": ".om",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.116.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "ometer",
+      "aliases": ["ometer", "ometer"],
+      "extensions": [".om"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "ometer",
+      "scopeName": "source.ometer",
+      "path": "./syntaxes/ometer.tmLanguage.json"
+    }]
+  }
+}
