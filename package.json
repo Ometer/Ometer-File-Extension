@@ -6,20 +6,39 @@
   "engines": {
     "vscode": "^1.116.0"
   },
+  "activationEvents": [
+    "*"
+  ],
   "categories": [
     "Programming Languages"
   ],
   "contributes": {
-    "languages": [{
-      "id": "ometer",
-      "aliases": ["ometer", "ometer"],
-      "extensions": [".om"],
-      "configuration": "./language-configuration.json"
-    }],
-    "grammars": [{
-      "language": "ometer",
-      "scopeName": "source.ometer",
-      "path": "./syntaxes/ometer.tmLanguage.json"
-    }]
+    "languages": [
+      {
+        "id": "ometer",
+        "aliases": [
+          "ometer",
+          "ometer"
+        ],
+        "extensions": [
+          ".om"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "ometer",
+        "scopeName": "source.ometer",
+        "path": "./syntaxes/ometer.tmLanguage.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "ometer-icons",
+        "label": "Oometer Icons",
+        "path": "./icons/ometer-icon-theme.json"
+      }
+    ]
   }
 }

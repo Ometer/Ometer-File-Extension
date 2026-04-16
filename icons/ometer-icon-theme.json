@@ -1,0 +1,12 @@
+{
+  "iconDefinitions": {
+    "om": {
+      "iconPath": "../svg/om.svg"
+    }
+  },
+  "fileExtensions": {
+    "om": "file"
+  },
+  "fileNames": {},
+  "languageIds": {}
+}
